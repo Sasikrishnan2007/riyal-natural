@@ -1,12 +1,17 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, Leaf } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 
 export default function NotFound() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-[#FAF9F6] px-6 text-center">
-      <span className="flex h-14 w-14 items-center justify-center rounded-full bg-[#E8F0E6] text-[#2D5A27]">
-        <Leaf className="h-7 w-7" />
-      </span>
+      <Image
+        src="/images/riya-logo.png"
+        alt="Riya Naturals — Pure Nature • Healthy Life"
+        width={316}
+        height={266}
+        className="h-20 w-auto object-contain"
+      />
       <p className="mt-5 text-xs font-semibold uppercase tracking-[0.25em] text-[#2D5A27]">
         404 &bull; Page Not Found
       </p>

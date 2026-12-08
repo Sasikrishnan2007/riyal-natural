@@ -8,7 +8,6 @@ import {
   CheckCircle2,
   Edit3,
   ExternalLink,
-  Leaf,
   Loader2,
   LogOut,
   Package,
@@ -99,12 +98,16 @@ export function AdminDashboardClient({
       <header className="sticky top-0 z-30 border-b border-[#E2DACD] bg-[#FDFBF7]/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#2D5A27] text-white">
-              <Leaf className="h-5 w-5" />
-            </span>
-            <div>
-              <h1 className="font-serif text-xl font-semibold text-[#1F241F]">
-                Riya Naturals Admin
+            <Image
+              src="/images/riya-logo.png"
+              alt="Riya Naturals"
+              width={316}
+              height={266}
+              className="h-11 w-auto object-contain"
+            />
+            <div className="border-l border-[#E2DACD] pl-3">
+              <h1 className="font-serif text-lg font-semibold text-[#1F241F]">
+                Admin Dashboard
               </h1>
               <p className="text-xs text-[#5A625A]">Signed in as {adminEmail}</p>
             </div>

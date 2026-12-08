@@ -1,9 +1,10 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { ArrowLeft, Database, Leaf, Loader2, Lock } from "lucide-react";
+import { ArrowLeft, Database, Loader2, Lock } from "lucide-react";
 import { adminSignInAction } from "@/app/admin/actions";
 import { useToast } from "@/components/ui/Toast";
 
@@ -54,12 +55,17 @@ export function AdminLoginClient({
             <span>Back to Storefront</span>
           </Link>
           <div className="mt-5 flex justify-center">
-            <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#2D5A27] text-white shadow-sm">
-              <Leaf className="h-6 w-6" />
-            </span>
+            <Image
+              src="/images/riya-logo.png"
+              alt="Riya Naturals — Pure Nature • Healthy Life"
+              width={316}
+              height={266}
+              priority
+              className="h-20 w-auto object-contain"
+            />
           </div>
-          <h1 className="mt-4 font-serif text-3xl font-semibold text-[#1F241F]">
-            Riya Naturals Admin
+          <h1 className="mt-3 font-serif text-2xl font-semibold text-[#1F241F]">
+            Admin Portal
           </h1>
           <p className="mt-1.5 text-sm text-[#5A625A]">
             Sign in to manage products, prices, stock, and store settings.

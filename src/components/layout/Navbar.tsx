@@ -1,8 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Leaf, Menu, ShoppingBag, X } from "lucide-react";
+import { Menu, ShoppingBag, X } from "lucide-react";
 import { useState } from "react";
 import { useCart } from "@/lib/cart-context";
 
@@ -26,19 +27,17 @@ export function Navbar() {
         {/* Brand Logo */}
         <Link
           href="/"
-          className="group flex items-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2D5A27] focus-visible:ring-offset-2 rounded-lg"
+          aria-label="Riya Naturals Home"
+          className="group flex items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2D5A27] focus-visible:ring-offset-2"
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#2D5A27] text-[#FAF9F6] shadow-sm transition-transform duration-300 group-hover:scale-105">
-            <Leaf className="h-5 w-5" />
-          </span>
-          <div className="flex flex-col">
-            <span className="font-serif text-xl font-semibold tracking-tight text-[#1F241F] sm:text-2xl">
-              Riya Naturals
-            </span>
-            <span className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#2D5A27]">
-              Pure Care, Naturally Yours
-            </span>
-          </div>
+          <Image
+            src="/images/riya-logo.png"
+            alt="Riya Naturals — Pure Nature • Healthy Life"
+            width={316}
+            height={266}
+            priority
+            className="h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-14"
+          />
         </Link>
 
         {/* Desktop Nav */}

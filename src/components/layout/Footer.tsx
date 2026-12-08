@@ -1,5 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Leaf, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import type { StoreSettings } from "@/lib/types";
 
 export function Footer({ settings }: { settings: StoreSettings }) {
@@ -9,12 +10,15 @@ export function Footer({ settings }: { settings: StoreSettings }) {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#2D5A27] text-[#FAF9F6]">
-                <Leaf className="h-4 w-4" />
-              </span>
-              <span className="font-serif text-xl font-semibold">Riya Naturals</span>
-            </div>
+            <Link href="/" className="inline-block">
+              <Image
+                src="/images/riya-logo.png"
+                alt="Riya Naturals — Pure Nature • Healthy Life"
+                width={316}
+                height={266}
+                className="h-14 w-auto object-contain"
+              />
+            </Link>
             <p className="text-sm leading-relaxed text-[#5A625A]">
               Pure Care, Naturally Yours. Handmade botanical soaps and caffeine-free herbal teas
               crafted in small batches with honest, pure ingredients.
